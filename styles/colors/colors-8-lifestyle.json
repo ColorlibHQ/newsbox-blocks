@@ -1,0 +1,65 @@
+{
+	"version": 3,
+	"title": "Lifestyle magazine",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#fffaf7"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#7A3144"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#412952"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#f6edea"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#412952"
+				},
+				{
+					"slug": "divider",
+					"name": "Divider",
+					"color": "#b9b9ba"
+				},
+				{
+					"slug": "dark",
+					"name": "Dark",
+					"color": "#7A3144"
+				},
+				{
+					"slug": "on-dark",
+					"name": "On-Dark",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#7A3144"
+				},
+				{
+					"slug": "overlay",
+					"name": "Overlay",
+					"color": "#fffaf7"
+				},
+				{
+					"slug": "primary-deep",
+					"name": "Primary-Deep",
+					"color": "#7A3144"
+				}
+			]
+		}
+	}
+}

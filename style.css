@@ -1,0 +1,44 @@
+/*
+Theme Name: Newsbox
+Theme URI: https://colorlib.com/wp/themes/newsbox/
+Update URI: https://updates.colorlib.com/theme/newsbox.json
+Author: Colorlib
+Author URI: https://colorlib.com/
+Description: Editorial layouts with a live post feed, archives, search, author pages and a reader tip line. Choose a design under Appearance → Starter Sites, preview your changes and edit the result in WordPress.
+Version: 1.0.0
+Requires at least: 6.6
+Tested up to: 7.2
+Requires PHP: 7.4
+Copyright (C) 2026 Colorlib
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: newsbox
+Tags: full-site-editing, block-patterns, custom-logo, translation-ready, blog
+*/
+body { margin: 0; overflow-wrap: anywhere; }
+.wp-site-blocks > * + *, .wp-site-blocks main > .wp-block-post-content { margin-block-start: 0; }
+.wp-site-blocks > main:not(:has(.cl-site)) { padding: clamp(18px,4vw,70px); }
+.wp-site-blocks > :is(header,footer) > .native-bar { padding: 28px 5%; }
+a:focus-visible, button:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.cl-site .cl-form form { display:grid; gap:1rem; }
+.cl-site .cl-form [aria-hidden=true]:has(input) { display:none; }
+.cl-site .cl-form form p { margin-block-end: 1rem; }
+.cl-form label, .cl-form :is(input,textarea,select) { display:block; width:100%; }
+.cl-form :is(input,textarea,select) { padding:.7em; border:1px solid currentColor; background:inherit; font:inherit; color:inherit; }
+.cl-form button { cursor:pointer; }
+.cl-site .cl-extra { margin:0; padding:var(--space) var(--edge); background:var(--paper); color:var(--ink); display:grid; gap:1.4rem; }
+.cl-site.cl-catalog .cl-extra { padding:1.25rem 0; }
+.cl-extra .wp-block-audio audio { width:100%; }
+.cl-extra a { color:inherit; }
+.cl-site .cl-extra .wp-block-post-template { padding:0; margin:0; }
+.cl-site .cl-extra .wp-block-post-title { font-size:clamp(1.35rem,2.4vw,2.4rem); }
+.cl-site .cl-extra .wp-block-post { padding-top:1rem; border-top: 2px solid currentColor; }
+.cl-site .cl-slot { padding:1rem 0; border-top:1px solid; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; }
+.cl-site .cl-slot p { font-size:1rem; }
+.cl-site .cl-header nav { font-size:1rem; }
+.cl-site .cl-hero > figure img { object-position:50% 38%; }
+.cl-site .cl-form, .cl-site .cl-form p { text-align:left; }
+.cl-site .cl-card { overflow-wrap:anywhere; }
+.cl-site.cl-immersive .cl-hero > figure::after, .cl-site.cl-immersive.cl-story .cl-feature > figure::after { background:linear-gradient(0deg,#000d,#0009 65%,#0004); }
+@media(max-width:1000px){.cl-header.cl-site > .wp-block-buttons {display:none}}
+@media(max-width:800px){.cl-site .cl-extra .wp-block-post-template{grid-template-columns:1fr}}

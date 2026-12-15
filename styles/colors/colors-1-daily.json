@@ -1,0 +1,65 @@
+{
+	"version": 3,
+	"title": "Daily news",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#fafcf8"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#1D222B"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#b41932"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#e2efe6"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#b41932"
+				},
+				{
+					"slug": "divider",
+					"name": "Divider",
+					"color": "#b9b9ba"
+				},
+				{
+					"slug": "dark",
+					"name": "Dark",
+					"color": "#1D222B"
+				},
+				{
+					"slug": "on-dark",
+					"name": "On-Dark",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#1D222B"
+				},
+				{
+					"slug": "overlay",
+					"name": "Overlay",
+					"color": "#fafcf8"
+				},
+				{
+					"slug": "primary-deep",
+					"name": "Primary-Deep",
+					"color": "#1D222B"
+				}
+			]
+		}
+	}
+}

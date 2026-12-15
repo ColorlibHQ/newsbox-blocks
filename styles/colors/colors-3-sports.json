@@ -1,0 +1,65 @@
+{
+	"version": 3,
+	"title": "Sports desk",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#fffffc"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#285235"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#202329"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#f6f2de"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#202329"
+				},
+				{
+					"slug": "divider",
+					"name": "Divider",
+					"color": "#b9b9ba"
+				},
+				{
+					"slug": "dark",
+					"name": "Dark",
+					"color": "#285235"
+				},
+				{
+					"slug": "on-dark",
+					"name": "On-Dark",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#285235"
+				},
+				{
+					"slug": "overlay",
+					"name": "Overlay",
+					"color": "#fffffc"
+				},
+				{
+					"slug": "primary-deep",
+					"name": "Primary-Deep",
+					"color": "#285235"
+				}
+			]
+		}
+	}
+}

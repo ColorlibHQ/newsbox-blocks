@@ -1,0 +1,16 @@
+{
+	"version": 3,
+	"title": "Manrope",
+	"styles": {
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--manrope)"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--manrope)"
+				}
+			}
+		}
+	}
+}

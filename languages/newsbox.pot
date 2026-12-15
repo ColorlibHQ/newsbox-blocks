@@ -1,0 +1,1175 @@
+# Copyright (C) 2026 Colorlib
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Newsbox 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/newsbox\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-15T13:51:36+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: newsbox\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Newsbox"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://colorlib.com/wp/themes/newsbox/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Editorial layouts with a live post feed, archives, search, author pages and a reader tip line. Choose a design under Appearance → Starter Sites, preview your changes and edit the result in WordPress."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Colorlib"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://colorlib.com/"
+msgstr ""
+
+#: inc/enquiry.php:43
+msgid "Your name"
+msgstr ""
+
+#: inc/enquiry.php:49
+msgid "Email address"
+msgstr ""
+
+#: inc/enquiry.php:55
+msgid "Phone number"
+msgstr ""
+
+#: inc/enquiry.php:61
+msgid "Company"
+msgstr ""
+
+#: inc/enquiry.php:67
+msgid "How can we help?"
+msgstr ""
+
+#: inc/enquiry.php:126
+msgid "General enquiry"
+msgstr ""
+
+#: inc/enquiry.php:169
+msgid "Request a consultation"
+msgstr ""
+
+#: inc/enquiry.php:196
+msgid "Leave this field empty"
+msgstr ""
+
+#: inc/enquiry.php:239
+msgid "Thank you — your enquiry is with us. We will reply by email shortly."
+msgstr ""
+
+#: inc/enquiry.php:240
+msgid "Please check the form: every field marked * needs an answer."
+msgstr ""
+
+#: inc/enquiry.php:241
+msgid "That email address does not look right."
+msgstr ""
+
+#: inc/enquiry.php:242
+msgid "Sorry, the enquiry could not be sent. Please email or call us instead."
+msgstr ""
+
+#: inc/enquiry.php:243
+msgid "That form had been open a while and expired. Please send it again."
+msgstr ""
+
+#. translators: %s: site name.
+#: inc/enquiry.php:364
+#, php-format
+msgid "[%s] Website enquiry"
+msgstr ""
+
+#: inc/features.php:16
+msgid "Only add examples to an empty blog. Clear the sample checkbox to use your own posts."
+msgstr ""
+
+#: inc/starter-content.php:9
+msgid "Daily news"
+msgstr ""
+
+#: inc/starter-content.php:10
+msgid "The city in focus"
+msgstr ""
+
+#: inc/starter-content.php:11
+msgid "Local reporting on public life, transport and the decisions shaping neighbourhoods this week."
+msgstr ""
+
+#: inc/starter-content.php:12
+#: inc/starter-content.php:214
+msgid "Send a tip"
+msgstr ""
+
+#: inc/starter-content.php:13
+msgid "Inside our newsroom"
+msgstr ""
+
+#: inc/starter-content.php:14
+msgid "Reporters attend public meetings, check original documents and invite responses before publication. Contact us with corrections."
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "City hall"
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "What the new budget means for residents."
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Transport"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Following the first bus of the morning."
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "Communities"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "The people behind a neighbourhood project."
+msgstr ""
+
+#: inc/starter-content.php:24
+#: inc/starter-content.php:103
+msgid "Taxi in a city street"
+msgstr ""
+
+#: inc/starter-content.php:25
+#: inc/starter-content.php:99
+msgid "Looking up at an office tower"
+msgstr ""
+
+#: inc/starter-content.php:26
+#: inc/starter-content.php:150
+msgid "Yellow school bus"
+msgstr ""
+
+#: inc/starter-content.php:27
+#: inc/starter-content.php:154
+msgid "Person walking in town"
+msgstr ""
+
+#: inc/starter-content.php:28
+#: inc/starter-content.php:149
+msgid "City rooftops"
+msgstr ""
+
+#: inc/starter-content.php:29
+#: inc/starter-content.php:151
+msgid "Pedestrians crossing the street"
+msgstr ""
+
+#: inc/starter-content.php:34
+msgid "Technology desk"
+msgstr ""
+
+#: inc/starter-content.php:35
+msgid "Inside the next release"
+msgstr ""
+
+#: inc/starter-content.php:36
+msgid "Independent reporting on software, hardware and the people building the tools we use every day."
+msgstr ""
+
+#: inc/starter-content.php:37
+msgid "Pitch a story"
+msgstr ""
+
+#: inc/starter-content.php:38
+msgid "How we test"
+msgstr ""
+
+#: inc/starter-content.php:39
+msgid "Our desk uses the same devices for each comparison. We publish the test conditions alongside results and update articles as products change."
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "Development"
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "Explaining the latest language changes."
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "Hardware"
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "Field notes from a month with a new machine."
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Work"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "How distributed teams make decisions."
+msgstr ""
+
+#: inc/starter-content.php:49
+#: inc/starter-content.php:178
+msgid "Colourful code on a dark screen"
+msgstr ""
+
+#: inc/starter-content.php:50
+#: inc/starter-content.php:175
+msgid "Source code on screen"
+msgstr ""
+
+#: inc/starter-content.php:51
+msgid "Print samples on a desk"
+msgstr ""
+
+#: inc/starter-content.php:52
+#: inc/starter-content.php:102
+#: inc/starter-content.php:179
+msgid "Hands typing at a laptop"
+msgstr ""
+
+#: inc/starter-content.php:53
+#: inc/starter-content.php:104
+msgid "Computer at a work desk"
+msgstr ""
+
+#: inc/starter-content.php:54
+#: inc/starter-content.php:100
+msgid "Notebook and coffee beside a laptop"
+msgstr ""
+
+#: inc/starter-content.php:59
+msgid "Sports desk"
+msgstr ""
+
+#: inc/starter-content.php:60
+msgid "Beyond the final score"
+msgstr ""
+
+#: inc/starter-content.php:61
+msgid "Weekend fixtures, post-match reports and profiles from school leagues to the national stage."
+msgstr ""
+
+#: inc/starter-content.php:62
+msgid "Share a result"
+msgstr ""
+
+#: inc/starter-content.php:63
+msgid "From the touchline"
+msgstr ""
+
+#: inc/starter-content.php:64
+msgid "Our contributors cover local fixtures in person. Send results with the competition, date and a club contact for verification."
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Football"
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "The weekend fixtures to watch."
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Basketball"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Three key moments from last night."
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "Running"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "A first look at the new course."
+msgstr ""
+
+#: inc/starter-content.php:74
+msgid "Playing field seen from above"
+msgstr ""
+
+#: inc/starter-content.php:75
+msgid "Corner flag on a football pitch"
+msgstr ""
+
+#: inc/starter-content.php:76
+msgid "Basketball at rest"
+msgstr ""
+
+#: inc/starter-content.php:77
+msgid "Runners outdoors"
+msgstr ""
+
+#: inc/starter-content.php:78
+msgid "Tennis court from above"
+msgstr ""
+
+#: inc/starter-content.php:79
+msgid "Athlete training indoors"
+msgstr ""
+
+#: inc/starter-content.php:84
+msgid "Business journal"
+msgstr ""
+
+#: inc/starter-content.php:85
+msgid "Markets and main streets"
+msgstr ""
+
+#: inc/starter-content.php:86
+msgid "A morning briefing on the businesses, employers and financial decisions behind the headlines."
+msgstr ""
+
+#: inc/starter-content.php:87
+msgid "Contact the desk"
+msgstr ""
+
+#: inc/starter-content.php:88
+msgid "Independent reporting"
+msgstr ""
+
+#: inc/starter-content.php:89
+msgid "Our reporters compare filings with interviews and local records. The editorial desk welcomes data and questions from readers."
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "Markets"
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "Reading the week in figures."
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "Enterprise"
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "How a local shop found a new audience."
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "Workplace"
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "Inside a small company’s four-day week."
+msgstr ""
+
+#: inc/starter-content.php:101
+msgid "Fashion boutique interior"
+msgstr ""
+
+#: inc/starter-content.php:109
+msgid "Arts and culture"
+msgstr ""
+
+#: inc/starter-content.php:110
+msgid "The week on stage"
+msgstr ""
+
+#: inc/starter-content.php:111
+msgid "Interviews, opening nights and thoughtful reviews from the city’s independent venues."
+msgstr ""
+
+#: inc/starter-content.php:112
+msgid "Submit a listing"
+msgstr ""
+
+#: inc/starter-content.php:113
+msgid "Our arts editors"
+msgstr ""
+
+#: inc/starter-content.php:114
+msgid "We commission critics who know their local scene. Send opening dates and access details early for the weekly listings."
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "Music"
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "Inside a late-night rehearsal."
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "Film"
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "A new season of independent cinema."
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "Exhibitions"
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "Small galleries worth a detour."
+msgstr ""
+
+#: inc/starter-content.php:124
+msgid "Musician under red lighting"
+msgstr ""
+
+#: inc/starter-content.php:125
+msgid "Guitarist playing live"
+msgstr ""
+
+#: inc/starter-content.php:126
+msgid "Light in a dark room"
+msgstr ""
+
+#: inc/starter-content.php:127
+msgid "Modern architecture"
+msgstr ""
+
+#: inc/starter-content.php:128
+msgid "Singer in red stage light"
+msgstr ""
+
+#: inc/starter-content.php:129
+msgid "Audience recording a performance"
+msgstr ""
+
+#: inc/starter-content.php:134
+msgid "Local newspaper"
+msgstr ""
+
+#: inc/starter-content.php:135
+msgid "Around the neighbourhood"
+msgstr ""
+
+#: inc/starter-content.php:136
+msgid "Street by street coverage of schools, planning decisions and weekend events close to home."
+msgstr ""
+
+#: inc/starter-content.php:137
+msgid "Tell us what’s on"
+msgstr ""
+
+#: inc/starter-content.php:138
+msgid "Your local correspondents"
+msgstr ""
+
+#: inc/starter-content.php:139
+msgid "Volunteer correspondents cover the streets they know. We meet readers at the market each Saturday morning."
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "Schools"
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "A new route for the school bus."
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "Planning"
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "What is changing on the high street."
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "Market day"
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "Meet three independent growers."
+msgstr ""
+
+#: inc/starter-content.php:152
+msgid "Farmers market sign"
+msgstr ""
+
+#: inc/starter-content.php:153
+msgid "Buildings along a street"
+msgstr ""
+
+#: inc/starter-content.php:159
+msgid "Gaming magazine"
+msgstr ""
+
+#: inc/starter-content.php:160
+msgid "After the loading screen"
+msgstr ""
+
+#: inc/starter-content.php:161
+msgid "Game reviews, studio conversations and tournament reports from a team that plays together."
+msgstr ""
+
+#: inc/starter-content.php:162
+msgid "Pitch a review"
+msgstr ""
+
+#: inc/starter-content.php:163
+msgid "Our review process"
+msgstr ""
+
+#: inc/starter-content.php:164
+msgid "We play on retail hardware and publish the platform and build number with every review. Reader submissions are welcome."
+msgstr ""
+
+#: inc/starter-content.php:169
+msgid "Reviews"
+msgstr ""
+
+#: inc/starter-content.php:169
+msgid "A closer look at the latest indie releases."
+msgstr ""
+
+#: inc/starter-content.php:170
+msgid "Studios"
+msgstr ""
+
+#: inc/starter-content.php:170
+msgid "Meet the team behind the soundtrack."
+msgstr ""
+
+#: inc/starter-content.php:171
+msgid "Events"
+msgstr ""
+
+#: inc/starter-content.php:171
+msgid "Dates for the next local tournament."
+msgstr ""
+
+#: inc/starter-content.php:174
+msgid "Illuminated audio controller"
+msgstr ""
+
+#: inc/starter-content.php:176
+msgid "Headphones against pink"
+msgstr ""
+
+#: inc/starter-content.php:177
+msgid "DJ at a mixing desk"
+msgstr ""
+
+#: inc/starter-content.php:184
+msgid "Lifestyle magazine"
+msgstr ""
+
+#: inc/starter-content.php:185
+msgid "Take the long way home"
+msgstr ""
+
+#: inc/starter-content.php:186
+msgid "Independent writing on slow travel, good food and homes with character."
+msgstr ""
+
+#: inc/starter-content.php:187
+msgid "Write for us"
+msgstr ""
+
+#: inc/starter-content.php:188
+msgid "Letters from the road"
+msgstr ""
+
+#: inc/starter-content.php:189
+msgid "Each issue starts with a place. Local writers share their favourite stops and photographers document a day in the neighbourhood."
+msgstr ""
+
+#: inc/starter-content.php:194
+msgid "Travel"
+msgstr ""
+
+#: inc/starter-content.php:194
+msgid "A quiet route around the lake."
+msgstr ""
+
+#: inc/starter-content.php:195
+msgid "Food"
+msgstr ""
+
+#: inc/starter-content.php:195
+msgid "What’s ripe at the market."
+msgstr ""
+
+#: inc/starter-content.php:196
+msgid "Interiors"
+msgstr ""
+
+#: inc/starter-content.php:196
+msgid "A brighter corner for reading."
+msgstr ""
+
+#: inc/starter-content.php:199
+msgid "Mountain lake"
+msgstr ""
+
+#: inc/starter-content.php:200
+msgid "Hiker looking out over a ridge"
+msgstr ""
+
+#: inc/starter-content.php:201
+msgid "Fruit and vegetables at a market"
+msgstr ""
+
+#: inc/starter-content.php:202
+msgid "Living room with plants"
+msgstr ""
+
+#: inc/starter-content.php:203
+msgid "Trees reflected in water"
+msgstr ""
+
+#: inc/starter-content.php:204
+msgid "Rocky coastline"
+msgstr ""
+
+#: inc/starter-content.php:212
+msgid "Sections"
+msgstr ""
+
+#: inc/starter-content.php:213
+msgid "The newsroom"
+msgstr ""
+
+#: inc/starter-content.php:215
+msgid "Desk"
+msgstr ""
+
+#: inc/starter-content.php:216
+msgid "Include a source and your preferred contact details. Keep confidential information out of this form."
+msgstr ""
+
+#: inc/starter-core.php:25
+#: inc/starter-core.php:26
+#: inc/starter-screen.php:22
+#: inc/starter-screen.php:116
+msgid "Starter Sites"
+msgstr ""
+
+#: inc/starter-core.php:233
+msgctxt "Title of the posts page created on activation"
+msgid "Blog"
+msgstr ""
+
+#: inc/starter-core.php:261
+#: inc/starter-core.php:272
+#: inc/starter-core.php:301
+msgid "The starter styles could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:441
+msgid "A template part could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:473
+msgid "A required starter section is missing or contains a circular reference."
+msgstr ""
+
+#: inc/starter-core.php:477
+msgid "A required starter section is empty."
+msgstr ""
+
+#: inc/starter-core.php:499
+msgid "A required starter plugin is not active."
+msgstr ""
+
+#: inc/starter-core.php:503
+msgid "The starter page template is unavailable."
+msgstr ""
+
+#: inc/starter-core.php:510
+msgid "A starter page has no sections."
+msgstr ""
+
+#: inc/starter-core.php:520
+msgid "A starter page could not be prepared."
+msgstr ""
+
+#: inc/starter-core.php:531
+msgid "The starter style could not be loaded."
+msgstr ""
+
+#: inc/starter-core.php:551
+#: inc/starter-core.php:582
+msgid "This setup was undone. Choose a starter again to create a new site."
+msgstr ""
+
+#: inc/starter-core.php:586
+msgid "That starter site does not exist."
+msgstr ""
+
+#: inc/starter-core.php:638
+msgid "Setup stopped before it finished. Please try again."
+msgstr ""
+
+#: inc/starter-core.php:653
+#: inc/starter-core.php:831
+#: inc/starter-core.php:839
+msgid "Some setup changes could not be restored."
+msgstr ""
+
+#: inc/starter-core.php:677
+msgid "Another starter is being built. Wait for it to finish before trying again."
+msgstr ""
+
+#: inc/starter-core.php:723
+msgid "The setup recovery copy could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:780
+msgid "There is no starter setup to undo."
+msgstr ""
+
+#: inc/starter-core.php:785
+#: inc/starter-core.php:800
+msgid "Pages or design settings have changed since setup. Undo is unavailable to protect your edits. Use page and style revisions to restore individual changes."
+msgstr ""
+
+#: inc/starter-core.php:821
+msgid "This setup is no longer the latest one. Refresh the starter screen."
+msgstr ""
+
+#: inc/starter-screen.php:34
+msgid "Explore starter sites and preview your design"
+msgstr ""
+
+#: inc/starter-screen.php:40
+msgid "You cannot change this site’s design."
+msgstr ""
+
+#: inc/starter-screen.php:60
+msgid "Choose a permitted logo."
+msgstr ""
+
+#: inc/starter-screen.php:68
+msgid "Confirm the design change before applying."
+msgstr ""
+
+#: inc/starter-screen.php:72
+msgid "Reload the starter and try again."
+msgstr ""
+
+#: inc/starter-screen.php:76
+msgid "Choose a starter to continue."
+msgstr ""
+
+#: inc/starter-screen.php:118
+msgid "Your previous design and homepage have been restored."
+msgstr ""
+
+#: inc/starter-screen.php:128
+msgid "Finish your website"
+msgstr ""
+
+#: inc/starter-screen.php:129
+msgid "Edit your copy and replace photos in each page. Review the navigation and test the main action before sharing."
+msgstr ""
+
+#: inc/starter-screen.php:135
+msgid "Edit design"
+msgstr ""
+
+#: inc/starter-screen.php:136
+msgid "View website"
+msgstr ""
+
+#: inc/starter-screen.php:147
+msgid "Undo restores your previous design and homepage. New pages and samples move to Trash or drafts."
+msgstr ""
+
+#: inc/starter-screen.php:148
+msgid "Undo last setup"
+msgstr ""
+
+#: inc/starter-screen.php:156
+msgid "Choose a starting point. Customize the text, photos and design in WordPress."
+msgstr ""
+
+#: inc/starter-screen.php:163
+msgid "Personalize and preview"
+msgstr ""
+
+#: inc/starter-screen.php:177
+msgid "All starter sites"
+msgstr ""
+
+#: inc/starter-screen.php:185
+msgid "Layout"
+msgstr ""
+
+#: inc/starter-screen.php:187
+msgid "Full website"
+msgstr ""
+
+#: inc/starter-screen.php:188
+msgid "One page"
+msgstr ""
+
+#: inc/starter-screen.php:191
+msgid "Site title"
+msgstr ""
+
+#: inc/starter-screen.php:193
+msgid "Choose logo"
+msgstr ""
+
+#: inc/starter-screen.php:194
+msgid "Headline"
+msgstr ""
+
+#: inc/starter-screen.php:195
+msgid "Introduction"
+msgstr ""
+
+#: inc/starter-screen.php:199
+msgid "Details"
+msgstr ""
+
+#: inc/starter-screen.php:202
+msgid "Design and main action"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Palette"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Typography"
+msgstr ""
+
+#: inc/starter-screen.php:210
+msgid "Button label"
+msgstr ""
+
+#: inc/starter-screen.php:211
+msgid "External action URL (optional)"
+msgstr ""
+
+#: inc/starter-screen.php:214
+msgid "Preview page"
+msgstr ""
+
+#: inc/starter-screen.php:215
+msgid "Home"
+msgstr ""
+
+#: inc/starter-screen.php:220
+msgid "Refresh preview"
+msgstr ""
+
+#: inc/starter-screen.php:221
+msgid "Add three sample posts on an empty blog."
+msgstr ""
+
+#: inc/starter-screen.php:222
+msgid "Publish new pages and apply the site title, logo, front page, navigation, header, footer and global styles. Existing pages stay available. Only the latest setup can be undone."
+msgstr ""
+
+#: inc/starter-screen.php:223
+msgid "Apply starter"
+msgstr ""
+
+#: inc/starter-screen.php:225
+msgid "Starter preview"
+msgstr ""
+
+#: inc/starter-setup.php:19
+msgid "Preview only. Links and forms are disabled. Nothing has been saved."
+msgstr ""
+
+#: inc/starter-setup.php:53
+msgid "This starter has no supporting sections."
+msgstr ""
+
+#: inc/starter-setup.php:61
+msgid "Enter a complete web address or leave the action URL empty."
+msgstr ""
+
+#: inc/starter-setup.php:106
+msgid "Choose an image you can edit in the Media Library."
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Header"
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Footer"
+msgstr ""
+
+#: inc/starter-setup.php:195
+msgid "Could not save your starter settings."
+msgstr ""
+
+#. translators: 1: the update host, 2: the list of values sent, 3: filter name.
+#: inc/updates.php:193
+#, php-format
+msgid "Newsbox checks %1$s for updates twice a day and sends %2$s. No personal data and no site name is sent, and the identifier is a one-way hash. Add the %3$s filter to switch it off."
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Fraunces"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Space-Grotesk"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Manrope"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Nunito"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-daily.json
+#: styles/colors/colors-2-tech.json
+#: styles/colors/colors-3-sports.json
+#: styles/colors/colors-4-business.json
+#: styles/colors/colors-5-culture.json
+#: styles/colors/colors-6-local.json
+#: styles/colors/colors-7-gaming.json
+#: styles/colors/colors-8-lifestyle.json
+msgctxt "Color name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-daily.json
+#: styles/colors/colors-2-tech.json
+#: styles/colors/colors-3-sports.json
+#: styles/colors/colors-4-business.json
+#: styles/colors/colors-5-culture.json
+#: styles/colors/colors-6-local.json
+#: styles/colors/colors-7-gaming.json
+#: styles/colors/colors-8-lifestyle.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-daily.json
+#: styles/colors/colors-2-tech.json
+#: styles/colors/colors-3-sports.json
+#: styles/colors/colors-4-business.json
+#: styles/colors/colors-5-culture.json
+#: styles/colors/colors-6-local.json
+#: styles/colors/colors-7-gaming.json
+#: styles/colors/colors-8-lifestyle.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-daily.json
+#: styles/colors/colors-2-tech.json
+#: styles/colors/colors-3-sports.json
+#: styles/colors/colors-4-business.json
+#: styles/colors/colors-5-culture.json
+#: styles/colors/colors-6-local.json
+#: styles/colors/colors-7-gaming.json
+#: styles/colors/colors-8-lifestyle.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-daily.json
+#: styles/colors/colors-2-tech.json
+#: styles/colors/colors-3-sports.json
+#: styles/colors/colors-4-business.json
+#: styles/colors/colors-5-culture.json
+#: styles/colors/colors-6-local.json
+#: styles/colors/colors-7-gaming.json
+#: styles/colors/colors-8-lifestyle.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-daily.json
+#: styles/colors/colors-2-tech.json
+#: styles/colors/colors-3-sports.json
+#: styles/colors/colors-4-business.json
+#: styles/colors/colors-5-culture.json
+#: styles/colors/colors-6-local.json
+#: styles/colors/colors-7-gaming.json
+#: styles/colors/colors-8-lifestyle.json
+msgctxt "Color name"
+msgid "Divider"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-daily.json
+#: styles/colors/colors-2-tech.json
+#: styles/colors/colors-3-sports.json
+#: styles/colors/colors-4-business.json
+#: styles/colors/colors-5-culture.json
+#: styles/colors/colors-6-local.json
+#: styles/colors/colors-7-gaming.json
+#: styles/colors/colors-8-lifestyle.json
+msgctxt "Color name"
+msgid "Dark"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-daily.json
+#: styles/colors/colors-2-tech.json
+#: styles/colors/colors-3-sports.json
+#: styles/colors/colors-4-business.json
+#: styles/colors/colors-5-culture.json
+#: styles/colors/colors-6-local.json
+#: styles/colors/colors-7-gaming.json
+#: styles/colors/colors-8-lifestyle.json
+msgctxt "Color name"
+msgid "On-Dark"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-daily.json
+#: styles/colors/colors-2-tech.json
+#: styles/colors/colors-3-sports.json
+#: styles/colors/colors-4-business.json
+#: styles/colors/colors-5-culture.json
+#: styles/colors/colors-6-local.json
+#: styles/colors/colors-7-gaming.json
+#: styles/colors/colors-8-lifestyle.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-daily.json
+#: styles/colors/colors-2-tech.json
+#: styles/colors/colors-3-sports.json
+#: styles/colors/colors-4-business.json
+#: styles/colors/colors-5-culture.json
+#: styles/colors/colors-6-local.json
+#: styles/colors/colors-7-gaming.json
+#: styles/colors/colors-8-lifestyle.json
+msgctxt "Color name"
+msgid "Overlay"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-daily.json
+#: styles/colors/colors-2-tech.json
+#: styles/colors/colors-3-sports.json
+#: styles/colors/colors-4-business.json
+#: styles/colors/colors-5-culture.json
+#: styles/colors/colors-6-local.json
+#: styles/colors/colors-7-gaming.json
+#: styles/colors/colors-8-lifestyle.json
+msgctxt "Color name"
+msgid "Primary-Deep"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without title"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: styles/colors/colors-1-daily.json
+msgctxt "Style variation name"
+msgid "Daily news"
+msgstr ""
+
+#: styles/colors/colors-2-tech.json
+msgctxt "Style variation name"
+msgid "Technology desk"
+msgstr ""
+
+#: styles/colors/colors-3-sports.json
+msgctxt "Style variation name"
+msgid "Sports desk"
+msgstr ""
+
+#: styles/colors/colors-4-business.json
+msgctxt "Style variation name"
+msgid "Business journal"
+msgstr ""
+
+#: styles/colors/colors-5-culture.json
+msgctxt "Style variation name"
+msgid "Arts and culture"
+msgstr ""
+
+#: styles/colors/colors-6-local.json
+msgctxt "Style variation name"
+msgid "Local newspaper"
+msgstr ""
+
+#: styles/colors/colors-7-gaming.json
+msgctxt "Style variation name"
+msgid "Gaming magazine"
+msgstr ""
+
+#: styles/colors/colors-8-lifestyle.json
+msgctxt "Style variation name"
+msgid "Lifestyle magazine"
+msgstr ""
+
+#: styles/typography/type-1-inter.json
+msgctxt "Style variation name"
+msgid "Inter"
+msgstr ""
+
+#: styles/typography/type-2-fraunces.json
+msgctxt "Style variation name"
+msgid "Fraunces"
+msgstr ""
+
+#: styles/typography/type-3-space-grotesk.json
+msgctxt "Style variation name"
+msgid "Space-Grotesk"
+msgstr ""
+
+#: styles/typography/type-4-manrope.json
+msgctxt "Style variation name"
+msgid "Manrope"
+msgstr ""
+
+#: styles/typography/type-5-nunito.json
+msgctxt "Style variation name"
+msgid "Nunito"
+msgstr ""

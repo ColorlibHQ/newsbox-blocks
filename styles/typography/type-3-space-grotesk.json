@@ -1,0 +1,16 @@
+{
+	"version": 3,
+	"title": "Space-Grotesk",
+	"styles": {
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--space-grotesk)"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--space-grotesk)"
+				}
+			}
+		}
+	}
+}

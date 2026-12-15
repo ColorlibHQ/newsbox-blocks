@@ -1,0 +1,65 @@
+{
+	"version": 3,
+	"title": "Local newspaper",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#fffdf9"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#194E47"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#7A3144"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#f5eee5"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#7A3144"
+				},
+				{
+					"slug": "divider",
+					"name": "Divider",
+					"color": "#b9b9ba"
+				},
+				{
+					"slug": "dark",
+					"name": "Dark",
+					"color": "#194E47"
+				},
+				{
+					"slug": "on-dark",
+					"name": "On-Dark",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#194E47"
+				},
+				{
+					"slug": "overlay",
+					"name": "Overlay",
+					"color": "#fffdf9"
+				},
+				{
+					"slug": "primary-deep",
+					"name": "Primary-Deep",
+					"color": "#194E47"
+				}
+			]
+		}
+	}
+}

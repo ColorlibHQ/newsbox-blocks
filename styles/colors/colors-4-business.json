@@ -1,0 +1,65 @@
+{
+	"version": 3,
+	"title": "Business journal",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#fffafa"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#513824"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#194E47"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#fdebf1"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#194E47"
+				},
+				{
+					"slug": "divider",
+					"name": "Divider",
+					"color": "#b9b9ba"
+				},
+				{
+					"slug": "dark",
+					"name": "Dark",
+					"color": "#513824"
+				},
+				{
+					"slug": "on-dark",
+					"name": "On-Dark",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#513824"
+				},
+				{
+					"slug": "overlay",
+					"name": "Overlay",
+					"color": "#fffafa"
+				},
+				{
+					"slug": "primary-deep",
+					"name": "Primary-Deep",
+					"color": "#513824"
+				}
+			]
+		}
+	}
+}

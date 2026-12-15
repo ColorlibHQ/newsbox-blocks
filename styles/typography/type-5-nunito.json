@@ -1,0 +1,16 @@
+{
+	"version": 3,
+	"title": "Nunito",
+	"styles": {
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--nunito)"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--nunito)"
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,198 @@
+{
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"layout": {
+			"contentSize": "1140px",
+			"wideSize": "1320px"
+		},
+		"typography": {
+			"fontFamilies": [
+				{
+					"name": "Inter",
+					"slug": "inter",
+					"fontFamily": "inter, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "inter",
+							"fontWeight": "400 700",
+							"fontStyle": "normal",
+							"src": [
+								"file:./assets/fonts/inter-normal-latin.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Fraunces",
+					"slug": "fraunces",
+					"fontFamily": "fraunces, serif",
+					"fontFace": [
+						{
+							"fontFamily": "fraunces",
+							"fontWeight": "400 700",
+							"fontStyle": "normal",
+							"src": [
+								"file:./assets/fonts/fraunces-normal-latin.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Space-Grotesk",
+					"slug": "space-grotesk",
+					"fontFamily": "space-grotesk, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "space-grotesk",
+							"fontWeight": "400 700",
+							"fontStyle": "normal",
+							"src": [
+								"file:./assets/fonts/space-grotesk-normal-latin.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Manrope",
+					"slug": "manrope",
+					"fontFamily": "manrope, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "manrope",
+							"fontWeight": "400 700",
+							"fontStyle": "normal",
+							"src": [
+								"file:./assets/fonts/manrope-normal-latin.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Nunito",
+					"slug": "nunito",
+					"fontFamily": "nunito, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "nunito",
+							"fontWeight": "400 700",
+							"fontStyle": "normal",
+							"src": [
+								"file:./assets/fonts/nunito-normal-latin.woff2"
+							]
+						}
+					]
+				}
+			],
+			"fluid": true
+		},
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#fafcf8"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#1D222B"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#b41932"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#e2efe6"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#b41932"
+				},
+				{
+					"slug": "divider",
+					"name": "Divider",
+					"color": "#b9b9ba"
+				},
+				{
+					"slug": "dark",
+					"name": "Dark",
+					"color": "#1D222B"
+				},
+				{
+					"slug": "on-dark",
+					"name": "On-Dark",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#1D222B"
+				},
+				{
+					"slug": "overlay",
+					"name": "Overlay",
+					"color": "#fafcf8"
+				},
+				{
+					"slug": "primary-deep",
+					"name": "Primary-Deep",
+					"color": "#1D222B"
+				}
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--base)",
+			"text": "var(--wp--preset--color--contrast)"
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--inter)",
+			"fontSize": "1.05rem",
+			"lineHeight": "1.6"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--fraunces)",
+					"fontWeight": "700",
+					"lineHeight": "1.12"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "currentColor"
+				}
+			}
+		},
+		"spacing": {
+			"blockGap": "1.5rem"
+		}
+	},
+	"customTemplates": [
+		{
+			"name": "page-no-title",
+			"title": "Page without title",
+			"postTypes": [
+				"page"
+			]
+		}
+	],
+	"templateParts": [
+		{
+			"name": "header",
+			"title": "Header",
+			"area": "header"
+		},
+		{
+			"name": "footer",
+			"title": "Footer",
+			"area": "footer"
+		}
+	]
+}
