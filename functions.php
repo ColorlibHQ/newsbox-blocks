@@ -1,7 +1,7 @@
 <?php
 /** Native site editing, optional starter setup and Colorlib updates. */
 defined( 'ABSPATH' ) || exit;
-const NEWSBOX_VERSION = '1.0.0';
+const NEWSBOX_VERSION = '1.0.1';
 const NEWSBOX_SETUP_FLAG = 'newsbox_front_page_created';
 
 add_action( 'after_setup_theme', static function () {
@@ -33,3 +33,5 @@ add_filter( 'newsbox_enquiry_fields', static function ( $fields ) {
 	return $fields;
 } );
 require get_parent_theme_file_path( 'inc/features.php' );
+
+require get_parent_theme_file_path( 'inc/showcase.php' );
